@@ -7,7 +7,9 @@ authors = [
     { name = "k-sakthi", email = "sakthik.tech@gmail.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "mcp[cli]>=2.4.1",
+]
 
 [project.scripts]
 mydb-mcp = "mydb_mcp:main"
